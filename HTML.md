@@ -49,6 +49,12 @@ Sed tincidunt lacus dui, vel fringilla ex dignissim in.</p>
 
 `<div>` division (logical section) of the document; this is a block element.
 
+```
+<div>
+      <p>this is a paragraph</p>
+</div>
+```
+
 `<ul>` unordered (bulleted) list
 
 `<ol>` ordered (numbered or lettered) list
