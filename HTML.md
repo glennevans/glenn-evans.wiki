@@ -75,8 +75,8 @@ Sed tincidunt lacus dui, vel fringilla ex dignissim in.</p>
 `<strong>`: strongly emphasized text; usually displays as bold
 
 `<a>`: anchor; used for links with the href attribute
-`
-<pre>`: “preformatted” text; block element usually used for multi-line code samples
+
+`<pre>`: “preformatted” text; block element usually used for multi-line code samples
 
 `<code>`: inline element used for code samples
 
