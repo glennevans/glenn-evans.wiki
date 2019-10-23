@@ -33,13 +33,18 @@ This content is structured into blocks. A page in HTML contains`:`
 
 `<p>` paragraph
 ```
-<p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin id orci a erat mattis placerat. Praesent
+<p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin id orci a erat mattis placerat. 
+Praesent
 tristique, turpis nec laoreet gravida, nisi sem feugiat tellus, non feugiat turpis urna ac justo. Donec non
 pretium diam. Nulla condimentum, leo eu tincidunt imperdiet, justo ligula interdum diam, 
-in placerat felis lectus in magna. Cras non vestibulum ex. Duis sodales maximus risus ac faucibus. 
-Fusce eleifend arcu a bibendum malesuada. Proin ultricies egestas elit, eu condimentum orci lobortis id. 
+in placerat felis lectus in magna. Cras non vestibulum ex. 
+Duis sodales maximus risus ac faucibus. 
+Fusce eleifend arcu a bibendum malesuada. 
+Proin ultricies egestas elit, eu condimentum orci lobortis id. 
 Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. 
-Proin luctus turpis tellus, nec ullamcorper augue suscipit quis. Suspendisse purus arcu, vestibulum sit amet est ac, tincidunt cursus orci. Sed tincidunt lacus dui, vel fringilla ex dignissim in.</p>
+Proin luctus turpis tellus, nec ullamcorper augue suscipit quis. Suspendisse purus arcu, 
+vestibulum sit amet est ac, tincidunt cursus orci. 
+Sed tincidunt lacus dui, vel fringilla ex dignissim in.</p>
 ```
 
 `<div>` division (logical section) of the document; this is a block element.
