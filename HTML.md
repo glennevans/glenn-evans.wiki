@@ -57,7 +57,22 @@ Sed tincidunt lacus dui, vel fringilla ex dignissim in.</p>
 
 `<ul>` unordered (bulleted) list
 
+```
+<ul>
+   <li></li>
+   <li></li>
+</ul>
+```
+
 `<ol>` ordered (numbered or lettered) list
+
+```
+<ol>
+<li></li>
+<li></li>
+<li></li>
+</ol>
+```
 
 `<li>` list item (appears within an unordered or ordered list)
 
