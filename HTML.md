@@ -48,13 +48,23 @@ This content is structured into blocks. A page in HTML contains`:`
 * `type="radio"`: radio button
 * `type="checkbox"`: check box
 * `type="button":` labeled button
+
 `<h1>, <h2>...<h6>` headings; 
-`<h1> `is a level one head; `<h6> `is level six. The smaller the level number, the larger the size.
+`<h1> `is a level one head; 
+
+`<h6> `is level six. The smaller the level number, the larger the size.
+
 `<img/>`: image
+
 `<em>`: emphasized text; usually displays as italic
+
 `<strong>`: strongly emphasized text; usually displays as bold
+
 `<a>`: anchor; used for links with the href attribute
-`<pre>`: “preformatted” text; block element usually used for multi-line code samples
+`
+<pre>`: “preformatted” text; block element usually used for multi-line code samples
+
 `<code>`: inline element used for code samples
+
 `<span>`: inline element used to mark a part of content; usually used with styles
 
