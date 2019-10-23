@@ -48,7 +48,8 @@ This content is structured into blocks. A page in HTML contains`:`
 * `type="radio"`: radio button
 * `type="checkbox"`: check box
 * `type="button":` labeled button
-`<h1>, <h2>...<h6>` headings; <h1> is a level one head; <h6> is level six. The smaller the level number, the larger the size.
+`<h1>, <h2>...<h6>` headings; 
+`<h1> `is a level one head; `<h6> `is level six. The smaller the level number, the larger the size.
 `<img/>`: image
 `<em>`: emphasized text; usually displays as italic
 `<strong>`: strongly emphasized text; usually displays as bold
