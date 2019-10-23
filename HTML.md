@@ -64,6 +64,7 @@ Sed tincidunt lacus dui, vel fringilla ex dignissim in.</p>
 * `type="button":` labeled button
 
 `<h1>, <h2>...<h6>` headings; 
+
 `<h1> `is a level one head; 
 
 `<h6> `is level six. The smaller the level number, the larger the size.
