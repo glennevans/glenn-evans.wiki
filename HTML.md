@@ -92,11 +92,26 @@ Sed tincidunt lacus dui, vel fringilla ex dignissim in.</p>
 
 `<img/>`: image
 
+```
+<img src="directoryname/filename.jpg" alt=:"name of the image" width="value" height="value">
+```
+
 `<em>`: emphasized text; usually displays as italic
 
 `<strong>`: strongly emphasized text; usually displays as bold
 
 `<a>`: anchor; used for links with the href attribute
+
+### Absolute Link
+```
+<a href="http://www.google.com">Link text goes here</a>
+```
+
+### Relative Link
+```
+<a href="index.html"> Name of link here</a>
+```
+
 
 `<pre>`: “preformatted” text; block element usually used for multi-line code samples
 
