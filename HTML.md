@@ -11,6 +11,22 @@ This content is structured into blocks. A page in HTML contains`:`
   * a `<head>` element that identifies the document title and other information about the document as a whole, and
   * a `<body>` element that contains the document content
 
+## Sample index.html page structure
+```<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+```
+
+
 
 # Common Elements
 ## Here are some of the more commonly used elements:
